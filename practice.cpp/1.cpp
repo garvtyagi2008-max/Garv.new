@@ -131,5 +131,3 @@ int main(){
     // str1=str.substr(0,6);
     // str2=str.substr(7,12);
     // cout<<str1+" "+str2;
-    
-}
